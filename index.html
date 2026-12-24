@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Quiet Fitness: the coach that knows when to push, and when to ease off</title>
-<meta name="description" content="Strength coaching that follows your recovery. Hush the Owl reads last night's sleep and heart rate from Apple Health and suggests one move for today.">
+<meta name="description" content="Strength coaching that fits your day, with or without a watch or ring. Hush the Owl always has a good next move for you.">
 <link rel="icon" href="assets/favicon.png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -247,6 +247,40 @@
   .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
   .reveal.in { opacity: 1; transform: none; }
   @media (prefers-reduced-motion: reduce) { .reveal { opacity: 1; transform: none; transition: none; } html { scroll-behavior: auto; } }
+  .scr { container-type: inline-size; width: 100%; height: 100%; border-radius: 36px; overflow: hidden; background: linear-gradient(170deg, #F3E0BD, #F7F3EA 34%); color: #1B2238; text-align: left; position: relative; }
+  .scr > * { font-size: 5.2cqw; margin-inline: 1em; line-height: 1.35; }
+  .scr small { font-size: .8em; color: #5D6275; font-weight: 400; display: block; }
+  .scr b { font-weight: 700; } .scr p { margin: 0; }
+  .scr .c { background: #FFFDF8; border-radius: 1.1em; padding: .8em .9em; margin-bottom: .65em; box-shadow: 0 1px 6px rgba(27,34,56,.07); }
+  .scr .lab { color: #7E5E22; font-weight: 600; } .scr .lk { color: #334069; font-weight: 600; }
+  .scr .t { font-size: 1.02em; } .scr .big { font-size: 1.3em; line-height: 1.25; } .scr .big small { font-size: .6em; display: inline; } .scr .min { font-size: 1.3em; white-space: nowrap; } .scr .min small { display: inline; font-size: .6em; }
+  .st { font-size: .75em; font-weight: 700; border-radius: 99px; padding: .2em .8em; color: #0F1424; } .st.green { background: #8FC2A8; } .st.red { background: #E8998B; }
+  .pill { font-size: .8em; font-weight: 600; background: #E6EBF1; color: #334069; border-radius: 99px; padding: .25em .8em; display: inline-flex; gap: .4em; align-items: center; }
+  .scr .go { background: #C9A96B; color: #141B2E; font-weight: 700; text-align: center; border-radius: 99px; padding: .65em; margin-top: .6em; }
+  .scr h4 { font: 700 7.4cqw/1.2 Inter, sans-serif; text-align: center; margin: 0 0 .5em; } .scr h4.l { text-align: left; margin-left: .65em; }
+  .scr .up { color: #334069; font-weight: 700; }
+  .step .shot.read { background: linear-gradient(170deg, #F3E0BD, #F7F3EA 70%); display: grid; align-content: center; } .shot.read .scr { height: auto; background: none; border-radius: 0; padding-top: .7em; } .shot.read .scr > * { font-size: 4.6cqw; }
+  .scr .r { display: flex; justify-content: space-between; align-items: center; gap: .5em; }
+  .feats .feat { align-content: start; }
+  .scr .way { font-weight: 600; margin-bottom: .35em; } .ans { display: flex; gap: .4em; margin-top: .5em; } .ans span { flex: 1; text-align: center; font-size: .82em; font-weight: 600; border: 1px solid #D8CDB6; border-radius: .8em; padding: .5em 0; white-space: nowrap; }
+  .scr .alt { background: #E6E6EA; color: #334069; font-weight: 700; text-align: center; border-radius: 99px; padding: .55em; margin-top: .55em; }
+  .ways { display: grid; grid-template-columns: repeat(2, minmax(0, 330px)); justify-content: center; gap: clamp(32px, 8vw, 110px); margin-bottom: 64px; }
+  .ways figure { margin: 0; display: grid; gap: 20px; justify-items: center; text-align: center; align-content: start; } .ways .phone { position: relative; width: min(290px, 100%); }
+  .ways figcaption { color: var(--muted); } .ways figcaption b { display: block; color: var(--ink); font: 600 1.3rem/1.3 Fraunces, serif; margin-bottom: 4px; }
+  @media (max-width: 720px) { .ways { grid-template-columns: minmax(0, 330px); gap: 48px; } }
+  .promise { font: 600 clamp(1.3rem, 2.2vw, 1.6rem)/1.3 Fraunces, serif; color: var(--fig); }
+  .hero-copy .promise + .lede { margin-top: -12px; }
+  /* Getting stronger */
+  .stronger { background: radial-gradient(900px 520px at 50% 45%, rgba(201,169,107,.38), transparent 70%), #141B2E; color: #fff; }
+  .stronger .lede { color: rgba(255,255,255,.82); }
+  .wins { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(20px, 4vw, 56px); align-items: end; }
+  .wins figure { margin: 0; display: grid; gap: 22px; justify-items: center; text-align: center; }
+  .wins .phone { position: relative; width: min(290px, 100%); }
+  .wins .share-card { width: min(290px, 100%); height: auto; border-radius: 22px; box-shadow: 0 30px 70px -20px rgba(201,169,107,.6); }
+  .wins figcaption { color: rgba(255,255,255,.8); max-width: 290px; }
+  .wins figcaption b { display: block; color: #fff; font: 600 1.3rem/1.3 Fraunces, serif; margin-bottom: 4px; }
+  @media (max-width: 860px) { .wins { grid-template-columns: 1fr; gap: 56px; } }
+  @media (min-width: 1180px) { .float-card { left: -84px; } }
 </style>
 </head>
 <body>
@@ -274,24 +308,22 @@
   <div class="wrap hero-grid">
     <div class="hero-copy">
       <span class="badge">Quiet Fitness. Coached by Hush.</span>
-      <h1>The coach that knows when to push, <em>and when to ease off.</em></h1>
-      <p class="lede">Each morning, Hush the Owl reads how you slept and recovered, then suggests one move for today. It remembers the weights you type and offers a little more when you're ready. You decide.</p>
-      <p class="beats">Reads your night. Sets your move. You decide.</p>
+      <h1>The coach that <em>knows when to push,</em> and when to ease off.</h1>
+      <p class="promise">You always have a good next move.</p>
+      <p class="lede">Wear a watch or ring, and Hush the Owl fits the day to your night. Without one, your plan is ready, and you can lighten it when you’re worn out.</p>
       <a class="store lg" href="https://testflight.apple.com/join/pV82fD2X" aria-label="Join the free beta on TestFlight"><svg aria-hidden="true"><use href="#phone-ic"/></svg><span><small>Free on TestFlight</small><b>Join the beta</b></span></a>
       <div class="trust">
         <span>Free during the beta</span>
+        <span>No watch needed</span>
         <span>No account</span>
         <span>Your data stays on your iPhone</span>
       </div>
       <a class="quiz-link" href="quiz.html">Push today, or ease off? Ask Hush in 30 seconds</a>
     </div>
-    <div class="phones" aria-label="Quiet Fitness's Today screen in the Sunlit and Alpine themes">
-      <div class="phone back"><img src="assets/today_alpine.jpg" alt="Quiet Fitness Today screen in the Alpine theme"></div>
-      <div class="phone front"><img src="assets/today_sunlit.jpg" alt="Quiet Fitness Today screen: recovery status Green, Ready to train today, with today's strength move, Upper A, 45 minutes"></div>
-      <div class="float-card" aria-hidden="true">
-        <div class="dot">✓</div>
-        <div><b>Ready to train</b><small>HRV 55 ms · usual 49–55</small></div>
-      </div>
+    <div class="phones">
+      <div class="phone back"><img src="assets/finish.jpg" alt="A finished workout in Quiet Fitness: 25 minutes, 12 sets, 9,810 lb lifted, 2 of 3 strength days this week and a new best on the bench press" width="720" height="1565"></div>
+      <div class="phone front"><img src="assets/today_green.jpg" alt="The Today screen in Quiet Fitness: ready to train today, Green, with Upper A, 45 minutes, and a Start workout button" width="720" height="1565"></div>
+      <div class="float-card" aria-hidden="true"><div class="dot">★</div><div><b>New best</b><small>Bench press, 145 lb × 8</small></div></div>
     </div>
   </div>
 </section>
@@ -299,14 +331,15 @@
 <!-- 2. Wearables -->
 <section class="strip center">
   <div class="wrap">
-    <div class="eyebrow">Works with your favorite wearable</div>
+    <div class="eyebrow">Works with or without a watch or ring</div>
     <div class="chips">
       <span class="chip"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="3"/><path d="M9 6l1-3h4l1 3M9 18l1 3h4l1-3"/></svg></i>Apple Watch</span>
       <span class="chip"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7"/><path d="M9.5 6.5L12 4l2.5 2.5"/></svg></i>Oura Ring</span>
       <span class="chip"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="8" width="18" height="8" rx="4"/><path d="M10 8v8M14 8v8"/></svg></i>WHOOP Band</span>
       <span class="chip"><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></svg></i>Apple Health</span>
+      <span class="chip"><i><svg aria-hidden="true"><use href="#phone-ic"/></svg></i>Just your iPhone</span>
     </div>
-    <p>Quiet Fitness reads synced overnight HRV and sleep data from any device connected to Apple Health.</p>
+    <p>With a watch or ring, last night’s recovery adjusts your day. Without one, your plan runs as written, and Hush asks how rested you feel.</p>
   </div>
 </section>
 
@@ -314,24 +347,21 @@
 <section id="why">
   <div class="wrap">
     <div class="head center reveal">
-      <h2>A calmer way to train</h2>
-      <p class="lede">Most plans treat every day the same. Quiet Fitness starts with how you are today.</p>
+      <h2>Get stronger, one good day at a time</h2>
+      <p class="lede">Rested or worn out, today has a move for you.</p>
     </div>
     <div class="grid3">
       <article class="card pain reveal">
-        <span class="num">01</span>
-        <h3>Train with your body, not against it</h3>
-        <p class="problem">A short night means a lighter session. A good night brings the full session, and a chance at more weight.</p>
+        <h3>Make the most of good days</h3>
+        <p class="problem">Feeling strong? Do the full session, with a chance to lift a little more. On a tired day, a lighter one still counts.</p>
       </article>
       <article class="card pain reveal">
-        <span class="num">02</span>
-        <h3>Know what to do</h3>
+        <h3>Open the app and start</h3>
         <p class="problem">Today's move is ready when you open the app: exercises, sets and reps, and the weights you typed last time.</p>
       </article>
       <article class="card pain reveal">
-        <span class="num">03</span>
         <h3>Consistency, not streaks</h3>
-        <p class="problem">Strength builds when you keep showing up, and a rest day counts as progress. No red rings.</p>
+        <p class="problem">Strength builds when you keep showing up, and a rest day counts as progress. There's no streak to lose.</p>
       </article>
     </div>
   </div>
@@ -346,23 +376,19 @@
     </div>
     <div class="steps">
       <div class="step card reveal">
-        <div class="shot sleep-art" aria-hidden="true">
-          <div class="stars"><i style="top:18%;left:20%"></i><i style="top:30%;left:72%"></i><i style="top:12%;left:58%"></i><i style="top:44%;left:14%"></i><i style="top:22%;left:86%"></i></div>
-          <div class="moon"></div>
-          <div class="metrics"><span>HRV</span><span>Resting heart rate</span><span>Sleep</span></div>
-        </div>
-        <div class="row"><span class="n">1</span><h3>Sleep as usual</h3></div>
-        <p>Your Apple Watch, Oura Ring or WHOOP saves your night to Apple Health: heart rate variability (HRV), resting heart rate and sleep.</p>
+        <div class="shot read" role="img" aria-label="Drawing of two morning cards. With a watch or ring: ready to train today, Green. Without one: how rested do you feel, with Rested, Okay and Worn out"><div class="scr" aria-hidden="true"><small class="way">With a watch or ring</small><div class="c"><div class="r"><b class="t">Ready to train today.</b><span class="st green">Green</span></div></div><small class="way">Without one</small><div class="c"><b class="t">How rested do you feel?</b><div class="ans"><span>Rested</span><span>Okay</span><span>Worn out</span></div></div></div></div>
+        <div class="row"><span class="n">1</span><h3>Start your morning</h3></div>
+        <p>With a watch or ring, Hush reads your night from Apple Health. Without one, Hush asks how rested you feel.</p>
       </div>
       <div class="step card reveal">
-        <div class="shot"><img src="assets/insights_alpine.jpg" alt="Quiet Fitness Insights: last night's HRV, resting heart rate and sleep against your usual" loading="lazy"></div>
-        <div class="row"><span class="n">2</span><h3>Read your morning</h3></div>
-        <p>Hush compares last night's readings with your usual and sets today's move.</p>
+        <div class="shot read" role="img" aria-label="Drawing of Today's move: Upper A, 45 minutes, with a Start workout button"><div class="scr" aria-hidden="true"><div class="c"><div class="r"><span class="pill"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.1em;height:1.1em" aria-hidden="true"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg> Strength</span><small>Today's move ›</small></div><div class="r"><b class="big">Upper A</b><b class="min">45<small> min</small></b></div><small>As planned</small><div class="go">▶ Start workout</div></div></div></div>
+        <div class="row"><span class="n">2</span><h3>See today’s move</h3></div>
+        <p>Your readings can make the day lighter for you. Without them, the plan stays as written until you change it.</p>
       </div>
       <div class="step card reveal">
-        <div class="shot"><img src="assets/workout_lift_woman.jpg" alt="A live Quiet Fitness workout: dumbbell bench press, 25 lb for 8 reps" loading="lazy"></div>
+        <div class="shot"><img src="assets/workout_lift_woman.jpg" alt="A workout in progress: dumbbell bench press, set 1 of 3, 25 lb for 8 reps, stopping with 1 to 3 reps left" loading="lazy"></div>
         <div class="row"><span class="n">3</span><h3>Do today's move</h3></div>
-        <p>Push on a good day, ease off on a hard one. Weights rise only on your yes.</p>
+        <p>Go for it on a good day, and go lighter on a hard one. When you're ready for more weight, you say yes.</p>
       </div>
     </div>
   </div>
@@ -376,11 +402,26 @@
       <p class="lede">Warm up, lift, breathe, cool down. Hush guides each step.</p>
     </div>
     <div class="tour-strip reveal" role="list">
-      <figure role="listitem"><img src="assets/workout_preview.jpg" alt="Today's workout in pictures: a 5-minute warm-up, two stretches, seven strength exercises and breathing, 45 minutes in all" loading="lazy"><figcaption><b>See the day first</b>Every step in pictures.</figcaption></figure>
-      <figure role="listitem"><img src="assets/workout_warmup.jpg" alt="Warm-up card: an easy treadmill walk or bike ride for 5 minutes, keeping it easy under 125 bpm" loading="lazy"><figcaption><b>Warm up easy</b>Five minutes to get moving.</figcaption></figure>
-      <figure role="listitem"><img src="assets/workout_lift_woman.jpg" alt="A workout in progress: dumbbell bench press, exercise 1 of 7, 25 lb for 8 reps, stopping with 1 to 3 reps left" loading="lazy"><figcaption><b>Lift with a guide</b>Your weight, your reps.</figcaption></figure>
-      <figure role="listitem"><img src="assets/workout_lift_man.jpg" alt="A workout in progress: lat pulldown, exercise 3 of 7, 100 lb for 10 reps" loading="lazy"><figcaption><b>A woman or a man</b>Pick the figure you prefer.</figcaption></figure>
+      <figure role="listitem"><img src="assets/workout_preview.jpg" alt="Today's workout in pictures: stretches, seven strength exercises and box breathing" loading="lazy"><figcaption><b>See the day first</b>Every step in pictures.</figcaption></figure>
+      <figure role="listitem"><img src="assets/workout_warmup.jpg" alt="Warm-up card: an easy treadmill walk or bike ride for 5 minutes, keeping it easy under 142 bpm" loading="lazy"><figcaption><b>Warm up easy</b>Five minutes to get moving.</figcaption></figure>
+      <figure role="listitem"><img src="assets/workout_lift_woman.jpg" alt="A workout in progress: dumbbell bench press, set 1 of 3, 25 lb for 8 reps, stopping with 1 to 3 reps left" loading="lazy"><figcaption><b>Lift with a guide</b>Your weight, your reps.</figcaption></figure>
+      <figure role="listitem"><img src="assets/workout_lift_man.jpg" alt="A workout in progress: lat pulldown, set 1 of 3, 100 lb for 10 reps" loading="lazy"><figcaption><b>A woman or a man</b>Pick the figure you prefer.</figcaption></figure>
       <figure role="listitem"><img src="assets/workout_breathing.jpg" alt="Cool-down: box breathing, round 1 of 4, breathe in for 4" loading="lazy"><figcaption><b>Breathe and stretch</b>A calm cool-down to finish.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- Getting stronger -->
+<section class="stronger" id="stronger">
+  <div class="wrap">
+    <div class="head center reveal">
+      <h2>See yourself getting stronger</h2>
+      <p class="lede">Every workout you finish moves your week forward, and Hush remembers every best.</p>
+    </div>
+    <div class="wins">
+      <figure class="reveal"><div class="phone"><img src="assets/finish.jpg" alt="A finished workout in Quiet Fitness: 25 minutes, 12 sets, 9,810 lb lifted, 2 of 3 strength days this week and a new best on the bench press" width="720" height="1565" loading="lazy"></div><figcaption><b>Feel the finish</b>Your week fills up with each workout.</figcaption></figure>
+      <figure class="reveal"><img class="share-card" src="assets/share_card.jpg" alt="A share card from Quiet Fitness: new best, bench press, 145 lb for 8 reps" width="720" height="1280" loading="lazy"><figcaption><b>Celebrate a new best</b>An extra rep earns a card you can share.</figcaption></figure>
+      <figure class="reveal"><img class="share-card" src="assets/progress.jpg" alt="The Progress screen in Quiet Fitness: active days, minutes and strength workouts over 6 months, and a card for each new best" width="720" height="985" loading="lazy"><figcaption><b>Watch it add up</b>Your active days, your workouts and every new best.</figcaption></figure>
     </div>
   </div>
 </section>
@@ -394,7 +435,7 @@
     </div>
     <div class="grid4">
       <article class="card move strength reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 7v10M18 7v10M3 9v6M21 9v6M6 12h12"/></svg></div><h3>Strength</h3><p>At home or in the gym, with sets and reps planned and your weights remembered.</p></article>
-      <article class="card move cardio reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Cardio</h3><p>Walk, run, ride or swim, sized to your recovery.</p></article>
+      <article class="card move cardio reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4l3-8 4 16 3-8h4"/></svg></div><h3>Cardio</h3><p>Walk, run, ride or swim, at a pace that suits your day.</p></article>
       <article class="card move flow reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12c3-4 6-4 9 0s6 4 9 0M3 18c3-4 6-4 9 0s6 4 9 0"/><circle cx="12" cy="5" r="2"/></svg></div><h3>Flow</h3><p>Guided mobility and stretching for easier days.</p></article>
       <article class="card move rest reveal"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg></div><h3>Rest</h3><p>Part of the plan, never a missed day.</p></article>
     </div>
@@ -404,12 +445,15 @@
 <!-- 6. Coached with care (Nov 22: features and trust merged into one section) -->
 <section class="how">
   <div class="wrap">
-    <div class="head reveal">
-      <h2>Coached with care</h2>
+    <div class="head center reveal">
+      <h2>A rough night can still lead to a good day</h2>
+      <p class="lede">There’s an easier way to keep going, whether or not you wear a device.</p>
     </div>
-    <div class="features">
-      <div class="phone reveal"><img src="assets/today_neon.jpg" alt="Quiet Fitness Today screen in the dark Neon theme: Ready to train, with today's strength move" loading="lazy"></div>
-      <div class="grid2">
+    <div class="ways">
+<figure class="reveal"><div class="phone"><img src="assets/today_red.jpg" alt="A low-recovery day in Quiet Fitness: a 15-minute walk and stretch, with Upper A ready to move to Thursday" width="720" height="1565" loading="lazy"></div><figcaption><b>With a watch or ring</b>After a rough night, Hush can switch to an easy walk and stretches. Your workout keeps its place.</figcaption></figure>
+<figure class="reveal"><div class="phone"><img src="assets/today_worn.jpg" alt="The Today screen in Quiet Fitness without a watch or ring: You feel worn out, with a Make today lighter button" width="720" height="1565" loading="lazy"></div><figcaption><b>Without one</b>Tell Hush you’re worn out, and lighten the day in one tap. Or keep the full plan.</figcaption></figure>
+</div>
+    <div class="grid4 feats">
         <div class="feat card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 6h10M4 12h16M4 18h7"/><circle cx="17" cy="6" r="2"/><circle cx="14" cy="18" r="2"/></svg></div>
           <h3>You stay in control</h3>
@@ -428,10 +472,9 @@
         <div class="feat card reveal">
           <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg></div>
           <h3>Private by design</h3>
-          <p>No account, no server, no AI model. Your readings stay on your iPhone and Apple Watch.</p>
+          <p>No account, no server, no AI model. Your data stays on your iPhone and Apple Watch.</p>
         </div>
       </div>
-    </div>
   </div>
 </section>
 
@@ -441,13 +484,17 @@
   <div class="wrap">
     <div class="head center reveal">
       <div class="owl-mini"><img src="assets/owl.png" alt="Hush the Owl, the Quiet Fitness coach" loading="lazy"></div>
-      <h2>Built for days like these</h2>
-      <p class="lede">A busy week rarely goes to plan. Hush bends with it.</p>
+      <h2>A good next move for every kind of day</h2>
+      <p class="lede">Some days you go for it. Some days you take it gently. Both move you forward.</p>
     </div>
-    <div class="grid3">
+    <div class="grid4">
       <article class="card scene reveal">
-        <span class="tag">Short night</span>
-        <p class="scene-line">Five hours of sleep? Today's lift gets lighter, and Hush tells you why.</p>
+        <span class="tag">Feeling rested</span>
+        <p class="scene-line">Do the full session, with a chance to lift a little more.</p>
+      </article>
+      <article class="card scene reveal">
+        <span class="tag">Worn out</span>
+        <p class="scene-line">A lighter workout still counts.</p>
       </article>
       <article class="card scene reveal">
         <span class="tag">Busy Tuesday</span>
@@ -455,7 +502,7 @@
       </article>
       <article class="card scene reveal">
         <span class="tag">Back after a break</span>
-        <p class="scene-line">No streaks to lose. Hush picks up where you are.</p>
+        <p class="scene-line">Start where you are. One workout gets you going again.</p>
       </article>
     </div>
   </div>
@@ -467,12 +514,16 @@
     <div class="head center reveal"><h2>Frequently asked questions</h2></div>
     <div class="faq">
       <details>
-        <summary>Do I need an Apple Watch?</summary>
-        <p>No. Quiet Fitness works with Apple Watch, Oura, WHOOP or any wearable that saves overnight HRV, resting heart rate and sleep to Apple Health. Connect Apple Health once in setup, and Hush reads it every morning.</p>
+        <summary>Do I need a watch or ring?</summary>
+        <p>No. Without one, your workouts, weights, Flow sessions, week and progress all work the same, and your plan runs as written. Each morning Hush asks how rested you feel, and you can make the day lighter in one tap. With a watch or ring that saves your heart readings to Apple Health, last night’s recovery adjusts the day too.</p>
       </details>
       <details>
-        <summary>Which Apple Watch do I need?</summary>
-        <p>Series 4 or later, or any SE, with watchOS 10 or later. Wear it to bed with sleep tracking on. Wrist temperature needs Series 8, Ultra or later, but isn't required.</p>
+        <summary>What if I get a watch or ring later?</summary>
+        <p>Once it shares your heart readings with Apple Health, Hush starts using them on its own. There’s nothing to switch on.</p>
+      </details>
+      <details>
+        <summary>Which Apple Watch works with it?</summary>
+        <p>If you use one, Series 4 or later, or any SE, with watchOS 10 or later. Wear it to bed with sleep tracking on. Wrist temperature needs Series 8, Ultra or later, but isn't required.</p>
       </details>
       <details>
         <summary>Can I train at home?</summary>
@@ -488,11 +539,11 @@
       </details>
       <details>
         <summary>How is my daily status worked out?</summary>
-        <p>Quiet Fitness compares your last week of HRV and resting heart rate with your usual from the past 30 days and how much yours vary, and your sleep with your sleep need. One slightly low night doesn't change the day. Temperature, breathing, workouts and low energy count less. Near usual: Green. Some off: Yellow. Many off, or pain: Red. It's set about 30 minutes after you wake and holds all day.</p>
+        <p>With a watch or ring, Quiet Fitness compares your last week of HRV and resting heart rate with your usual from the past 30 days and how much yours vary, and your sleep with your sleep need. One slightly low night doesn't change the day. Temperature, breathing, workouts and low energy count less. Near usual: Green. Some off: Yellow. Many off, or pain: Red. It's set about 30 minutes after you wake and holds all day. Without one, there’s no color to read, only how you say you feel.</p>
       </details>
       <details>
-        <summary>How does Quiet Fitness help me avoid burnout?</summary>
-        <p>It matches each day to your overnight recovery. On low-recovery days, Today's move becomes light mobility or rest.</p>
+        <summary>What happens after a bad night?</summary>
+        <p>You still have a good move. With a watch or ring, your workout can get lighter, or become an easy walk and stretches. Without one, your plan stays as it is, and you can make it lighter in one tap. Either way, if you tell Hush you’re ill or your pain is getting worse, the day turns easy.</p>
       </details>
       <details>
         <summary>Is Quiet Fitness medical advice?</summary>
@@ -512,9 +563,9 @@
     <div class="cta-band reveal">
       <div>
         <h2>Train well. Rest well. Keep going.</h2>
-        <p>Let last night guide today. Free during the beta.</p>
+        <p>Setup takes about 2 minutes. Then your first move is ready. Free during the beta.</p>
         <a class="store lg" href="https://testflight.apple.com/join/pV82fD2X" aria-label="Join the free Quiet Fitness beta on TestFlight"><svg aria-hidden="true"><use href="#phone-ic"/></svg><span><small>Free on TestFlight</small><b>Join the beta</b></span></a>
-        <p class="launch-note">Free beta through Apple’s TestFlight app. Requires iPhone; an Apple Watch, Oura or WHOOP gives Hush its readings.</p>
+        <p class="launch-note">Free beta through Apple’s TestFlight app. Requires iPhone. A watch or ring is optional.</p>
       </div>
       <div class="owl"><img src="assets/owl.png" alt="Hush the Owl, the Quiet Fitness coach"></div>
     </div>
